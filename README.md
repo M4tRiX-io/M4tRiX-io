@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:38bdf8&height=200&section=header&text=Maxime%20Robbe&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=M4tRiX_%20%7C%20D%C3%A9veloppeur%20Fullstack%20%26%20Mobile&descSize=18&descAlignY=58" alt="Maxime Robbe, M4tRiX_, développeur fullstack et mobile" width="100%" />
+  <img src="./banner.svg" alt="Maxime Robbe, M4tRiX_" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Flutter+%2B+API+REST+%2B+SQL;Docker%2C+Linux+et+automatisation+en+Python;IA+locale+avec+Ollama+et+LM+Studio;Comprendre+avant+de+modifier" alt="Flutter, API REST, SQL, Docker, IA locale" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Flutter+%2B+API+REST+%2B+SQL;Jeux+Roblox+et+jeux+web+en+HTML;Tests+cyber+en+local+et+IA+avec+Ollama;Comprendre+avant+de+modifier" alt="Flutter, API REST, SQL, Docker, IA locale" />
 </p>
 
 <p align="center">
@@ -20,8 +20,8 @@
 nom: Maxime Robbe
 pseudo: M4tRiX_
 formation: BTS SIO option SLAM, Lycée Fénelon Notre-Dame (La Rochelle)
-domaines: [mobile, web, API REST, bases de données]
-terrain_de_jeu: [Docker, Debian, Python, IA locale]
+domaines: [mobile, web, API REST, bases de données, jeux]
+terrain_de_jeu: [Roblox, jeux HTML, cyber en local, Docker, Debian, Python, IA locale]
 methode: observer, tester, lire les logs, puis modifier
 ```
 
@@ -48,13 +48,28 @@ Une faille reproduite puis corrigée avec **Flask**, **SQLite** et des **requêt
 
 `Cybersécurité applicative` `OWASP A05:2025` `Python`
 
+### Développement de jeux
+
+| Terrain | Ce que je fais |
+| :--- | :--- |
+| **Roblox** | Développement de jeux et de mécaniques avec Roblox Studio (Luau) |
+| **Web** | Jeux jouables dans le navigateur en HTML et JavaScript |
+
+---
+
+## Cybersécurité en local
+
+Une partie de mon temps libre est consacrée à des **tests de sécurité dans mon propre environnement** : reproduire une faille, l’observer, puis la corriger. Ma démo d’injection SQL en est un exemple.
+
 ---
 
 ## Stack technique
 
 **Langages**
 
-<img src="https://skillicons.dev/icons?i=cs,py,php,js,dart&theme=dark" alt="C#, Python, PHP, JavaScript, Dart" />
+<img src="https://skillicons.dev/icons?i=cs,py,php,js,dart,html,lua&theme=dark" alt="C#, Python, PHP, JavaScript, Dart, HTML, Lua / Luau" />
+
+`Luau (Roblox)`
 
 **Mobile, web et API**
 
@@ -101,7 +116,3 @@ Une faille reproduite puis corrigée avec **Flask**, **SQLite** et des **requêt
 ## Hors du clavier
 
 Mécanique auto (entretien, diagnostic, optimisation) et simracing sur le Nürburgring. La même logique qu’en code : mesurer, diagnostiquer, régler.
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e3a8a,100:0f172a&height=100&section=footer" alt="" width="100%" />
-</p>
